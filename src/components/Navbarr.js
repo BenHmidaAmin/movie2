@@ -1,6 +1,5 @@
-import { useState, useEffect } from "react";
 
-function Navbarr({settext}) {
+function Navbarr({ settext }) {
   return (
     <nav className="navbar">
       <div className="navbar-left">
@@ -8,33 +7,33 @@ function Navbarr({settext}) {
 
         <ul className="nav-links">
           <li>
-            <a href="#">Home</a>
+            <a href="/">Home</a>
           </li>
           <li>
-            <a href="#">TV Shows</a>
+            <a href="/">TV Shows</a>
           </li>
           <li>
-            <a href="#">Movies</a>
+            <a href="/">Movies</a>
           </li>
           <li>
-            <a href="#">New & Popular</a>
+            <a href="/">New & Popular</a>
           </li>
           <li>
-            <a href="#">My List</a>
+            <a href="/">My List</a>
           </li>
         </ul>
       </div>
 
       <div className="navbar-right">
-        <div class="search-wrapper">
+        <div className="search-wrapper">
           <svg
-            class="search-icon"
+            className="search-icon"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
           >
             <circle cx="11" cy="11" r="8" />
             <line x1="21" y1="21" x2="16.65" y2="16.65" />
@@ -42,7 +41,7 @@ function Navbarr({settext}) {
 
           <input
             type="text"
-            class="search-input"
+            className="search-input"
             placeholder="Search anything..."
             onChange={(e) => settext(e.target.value)}
           />
@@ -68,4 +67,5 @@ function Navbarr({settext}) {
     </nav>
   );
 }
+
 export default Navbarr;
