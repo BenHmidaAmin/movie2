@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import './App.css';
 import Navbarr from './components/Navbarr';
 import { useState } from 'react';
